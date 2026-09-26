@@ -1,0 +1,23 @@
+{
+  "name": "ruler-gallery",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DATUM — remix, re-think, re:imagine. A catalog of tactile measuring instruments.",
+  "packageManager": "pnpm@10.14.0",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "build": "pnpm -r --filter \"./packages/**\" run build && pnpm --filter @datum/web run build",
+    "dev": "pnpm --filter @datum/web run dev",
+    "preview": "pnpm --filter @datum/web run preview",
+    "typecheck": "pnpm -r run typecheck",
+    "lint": "pnpm -r run lint",
+    "test": "pnpm -r run test",
+    "bundle": "pnpm --filter @datum/web run build && node scripts/bundle-report.mjs",
+    "verify": "pnpm typecheck && pnpm test && pnpm build"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

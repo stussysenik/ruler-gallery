@@ -1,0 +1,23 @@
+{
+  "name": "@datum/catalog",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "The seeded collection: 24 tactile measuring instruments, validated at build time.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@datum/domain": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vitest": "^5.0.2"
+  }
+}

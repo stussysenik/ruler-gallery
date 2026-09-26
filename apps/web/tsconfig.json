@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "types": ["vite/client", "node"],
+    "isolatedDeclarations": false,
+    "paths": {
+      "@datum/domain": ["../../packages/domain/src/index.ts"],
+      "@datum/catalog": ["../../packages/catalog/src/index.ts"]
+    }
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx", "uno.config.ts", "vite.config.ts"]
+}
